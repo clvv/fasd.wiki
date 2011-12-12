@@ -57,7 +57,7 @@ Here is where a trick comes in. Since \(path\) consists of segments which looks 
 
 (For instance n("def", "/abc/def/ghi") = 2/3). Then we define the estimate function \(likelihood\) to be
 
-\[ likelihood = \left\{
+\[ likelihood(pattern, path) = \left\{
      \begin{array}{lr}
       F : n(pattern. path) = 1 \\
       n(pattern, path) : otherwise  

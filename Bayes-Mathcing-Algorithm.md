@@ -2,7 +2,7 @@
 
 ## Introduction
 
-`f` has a mathematical model for its mathcing algorithm. Specifically, it utilizes Bayes inference for mathcing and searching.
+`f` has a mathematical model for its mathcing algorithm. Specifically, it utilizes Bayesian inference for mathcing and searching.
 
 In this article, all capitalized and boldface variables are considered sets, and all corresponding lower case variables are considered elements of those sets. The set of all observed paths is denoted as \(\mathbf{Path}\), and the set of given patterns is denoted as \(\mathbf{Pattern}\).
 

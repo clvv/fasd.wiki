@@ -64,7 +64,7 @@ Here is where a trick comes in. Since \(path\) consists of segments which looks 
      \end{array}
    \right \]
 
-Where \(F\) is relatively big constant, usually at least 10. This way, we can prioritize a path if the pattern matches the last segment. This algorithm resembles the common sense when users are forming the search patterns: search patterns are more likely to match the file names.
+Where \(F\) is relatively big constant, usually at least 10. This way, we can prioritize a path if the pattern matches the last segment. This algorithm resembles the common sense when users are forming the search patterns: search patterns are more likely to match the filennames.
 
 ## Calculating the Rank
 
@@ -74,4 +74,4 @@ The rank, or "posterior", is just the product of the prior and the likelihood, a
 
 ## Finding the Optimal Path
 
-The Optimal path is just the path with the highest rank.
+The optimal path is just the path with the highest rank.

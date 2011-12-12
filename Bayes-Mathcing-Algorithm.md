@@ -12,7 +12,7 @@ When users provide a set of patterns, \(\mathbf{Pattern}\). `f` tries to find \(
 
 \[ P( path | \mathbf{Pattern} ) = \frac{ P(\mathbf{Pattern}|path)P(path) }{ \sum \limits_{pattern \in \mathbf{Pattern}} P(path|pattern)P(pattern) } \]
 
-Since `f` only needs find the path with highest probability, and notice that the denomenator is the same for all \(path\). So we define:
+Since `f` only needs find the path with highest probability, and notice that the denominator is the same for all \(path\). So we define:
 
 \[ rank(path) = P(\mathbf{Pattern}|path)P(path) \]
 

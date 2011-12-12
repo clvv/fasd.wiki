@@ -8,7 +8,7 @@ In this article, all capitalized and boldface variables are considered sets, and
 
 ## Bayes Rule
 
-When users provide a set of patterns, \(\mathbf{Pattern}\). `f` tries to find \(P(path|\mathbf{Pattern})\) for all \( path \in \mathbf{Path}\), or in words, the probability of each path given the set of search patterns. Apply Bayes rule, we have:
+When users provide a set of patterns, \(\mathbf{Pattern}\). `f` tries to find \(P(path|\mathbf{Pattern})\) for all \( path \in \mathbf{Path}\), or in words, the probability of each path given the set of search patterns. Apply [Bayes rule](https://en.wikipedia.org/wiki/Bayesian_inference#Multiple_observations), we have:
 
 \[ P( path | \mathbf{Pattern} ) = \frac{ P(\mathbf{Pattern}|path)P(path) }{ \sum \limits_{pattern \in \mathbf{Pattern}} P(path|pattern)P(pattern) } \]
 

@@ -13,3 +13,7 @@ There's an ebuild at http://mestvaelt.gavagai.nl:8080/file/tip/app-misc/fasd .
 Install via Homebrew:
 
     brew install fasd
+
+## oh-my-zsh
+
+   https://github.com/robbyrussell/oh-my-zsh/blob/master/plugins/fasd/fasd.plugin.zsh

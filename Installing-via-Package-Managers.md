@@ -18,4 +18,4 @@ Install via Homebrew:
 
    https://github.com/robbyrussell/oh-my-zsh/blob/master/plugins/fasd/fasd.plugin.zsh
 
-`echo 'plugins=(fasd)' >> ~./zshrc` Make sure to check and properly append `plugins` variable!
+`echo 'plugins=(fasd)' >> ~/.zshrc` Make sure to check and properly append `plugins` variable!

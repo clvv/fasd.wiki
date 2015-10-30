@@ -6,7 +6,11 @@ AUR (git): https://aur.archlinux.org/packages.php?ID=59605
 
 ## Gentoo Linux
 
-There's an ebuild at http://mestvaelt.gavagai.nl:8080/file/tip/app-misc/fasd .
+There's an ebuild at http://mestvaelt.gavagai.nl:8080/file/tip/app-misc/fasd.
+
+## OpenSUSE, Redhat, CentOS (rpm-based)
+
+RPMs are available at https://build.opensuse.org/package/show/utilities/fasd.
 
 ## Mac OS X
 

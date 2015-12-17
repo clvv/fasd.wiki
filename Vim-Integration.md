@@ -15,4 +15,4 @@ function! Z(...)
 endfunction
 ```
 
-What? You want to open files fasd-sytle in Vim? Try [CtrlP](https://github.com/kien/ctrlp.vim), [FuzzyFinder](http://www.vim.org/scripts/script.php?script_id=1984), or [Command-T](https://wincent.com/products/command-t).
+What? You want to open files fasd-style in Vim? Try [CtrlP](https://github.com/kien/ctrlp.vim), [FuzzyFinder](http://www.vim.org/scripts/script.php?script_id=1984), or [Command-T](https://wincent.com/products/command-t).

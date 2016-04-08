@@ -1,8 +1,8 @@
 ## Arch Linux
 
-AUR: https://aur.archlinux.org/packages.php?ID=56604
+AUR: https://aur.archlinux.org/packages/fasd/
 
-AUR (git): https://aur.archlinux.org/packages.php?ID=59605
+AUR (git): https://aur.archlinux.org/packages/fasd-git/
 
 ## Gentoo Linux
 

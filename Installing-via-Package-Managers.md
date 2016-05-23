@@ -1,5 +1,6 @@
 After installing via the instructions in the appropriate section below, add this to your startup script:
-eval "$(fasd --init auto)"
+
+    eval "$(fasd --init auto)"
 
 For more information, type:
 

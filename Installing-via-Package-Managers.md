@@ -1,6 +1,15 @@
+After installing via the instructions in the appropriate section below, add this to your startup script:
+eval "$(fasd --init auto)"
+
+For more information, type:
+
+    man fasd
+
 ## Debian / Ubuntu
 
-https://launchpad.net/~aacebedo/+archive/ubuntu/fasd
+    $ sudo add-apt-repository ppa:aacebedo/fasd
+    $ sudo apt update
+    $ sudo apt install fasd
 
 ## Arch Linux
 

@@ -1,3 +1,7 @@
+## Debian / Ubuntu
+
+https://launchpad.net/~aacebedo/+archive/ubuntu/fasd
+
 ## Arch Linux
 
 AUR: https://aur.archlinux.org/packages/fasd/

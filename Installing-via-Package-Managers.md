@@ -10,7 +10,7 @@ For more information, type:
 
     $ sudo add-apt-repository ppa:aacebedo/fasd
     $ sudo apt-get update
-    $ sudo apt install fasd
+    $ sudo apt-get install fasd
 
 ## Arch Linux
 

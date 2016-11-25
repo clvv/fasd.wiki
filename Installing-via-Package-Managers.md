@@ -9,7 +9,7 @@ For more information, type:
 ## Debian / Ubuntu
 
     $ sudo add-apt-repository ppa:aacebedo/fasd
-    $ sudo apt update
+    $ sudo apt-get update
     $ sudo apt install fasd
 
 ## Arch Linux

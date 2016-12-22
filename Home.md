@@ -7,6 +7,7 @@
 * [Tweaks](https://github.com/clvv/fasd#tweaks)
 * [Tab completion](https://github.com/clvv/fasd#tab-completion)
 * [Backends](https://github.com/clvv/fasd#backends)
+* [Dmenu frontend](https://github.com/clvv/fasd/wiki/Dmenu-Frontend)
 
 ## Other information
 * [Bayesian ranking](https://github.com/clvv/fasd/wiki/Bayesian-Ranking)

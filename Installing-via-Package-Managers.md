@@ -30,6 +30,10 @@ There's an ebuild at http://mestvaelt.gavagai.nl:8080/file/tip/app-misc/fasd.
 
 RPMs are available at https://build.opensuse.org/package/show/utilities/fasd.
 
+## Slackware
+
+SlackBuilds for fasd are available on [SBo](https://slackbuilds.org/) (most easily accessible via [sbopkg](https://www.sbopkg.org/)).
+
 ## Mac OS X
 
 Install via Homebrew:

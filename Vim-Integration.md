@@ -10,7 +10,7 @@ function! Z(...)
   let path = system(cmd)
   if isdirectory(path)
     echo path
-    exec 'cd ' . path
+    exec 'cd ' . "\"${path}\""
   endif
 endfunction
 ```

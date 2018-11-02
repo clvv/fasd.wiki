@@ -39,7 +39,8 @@ SlackBuilds for fasd are available on [SBo](https://slackbuilds.org/) (most easi
 Install via Homebrew:
 
     brew install fasd
-    (For some Mac OS - at least 10.12.6: need to brew install gawk, gnu-sed, and set them as awk,sed to be used by fasd)
+
+(For some Mac OS - at least 10.12.6: need to brew install gawk, gnu-sed, and set them as awk,sed to be used by fasd)
 
 ## oh-my-zsh
 

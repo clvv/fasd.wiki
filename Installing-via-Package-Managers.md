@@ -22,6 +22,10 @@ AUR (git): https://aur.archlinux.org/packages/fasd-git/
 
     $ nix-env -i fasd
 
+## Void Linux
+
+    $ xbps-install fasd
+
 ## Gentoo Linux
 
 There's an ebuild at http://mestvaelt.gavagai.nl:8080/file/tip/app-misc/fasd.

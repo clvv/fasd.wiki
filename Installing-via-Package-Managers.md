@@ -14,7 +14,7 @@ For more information, type:
 
 ## Arch Linux
 
-AUR: https://aur.archlinux.org/packages/fasd/
+    $ pacman -S fasd
 
 AUR (git): https://aur.archlinux.org/packages/fasd-git/
 

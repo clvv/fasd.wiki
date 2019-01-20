@@ -44,6 +44,8 @@ Install via Homebrew:
 
 ## oh-my-zsh
 
-   https://github.com/robbyrussell/oh-my-zsh/blob/master/plugins/fasd/fasd.plugin.zsh
+First, install fasd using one of the methods above. Then, enable the [fasd plugin](https://github.com/robbyrussell/oh-my-zsh/blob/master/plugins/fasd/fasd.plugin.zsh) in your zshrc file:
 
-`echo 'plugins=(fasd)' >> ~/.zshrc` Make sure to check and properly append `plugins` variable!
+```zsh
+plugins=(... fasd)
+```

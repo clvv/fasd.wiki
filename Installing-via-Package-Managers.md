@@ -6,6 +6,15 @@ For more information, type:
 
     man fasd
 
+## Snap
+
+Snap for fasd are available on [snap store](https://snapcraft.io/fasd).
+
+    sudo snap install fasd --beta
+
+[![Get it from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-white.svg)](https://snapcraft.io/fasd)
+
+
 ## Debian / Ubuntu
 
     $ sudo add-apt-repository ppa:aacebedo/fasd
